@@ -1,0 +1,72 @@
+/* 기본 폰트 설정 */
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Raleway", sans-serif;
+}
+
+/* 필요한 경우 추가 스타일 작성 가능 */
+
+/* 프로필 이미지 액자 */
+.profile-frame {
+  display: inline-block;
+  width: 45%;
+  padding: 0;
+  border: 3px solid #000;
+  border-radius: 8px;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.profile-inner {
+  line-height: 0;
+}
+
+.profile-img {
+  display: block !important;
+  width: 100%;
+  border: none !important;
+  outline: none !important;
+}
+
+/* 포트폴리오 카드 행 */
+.portfolio-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  padding: 0 8px;
+  margin-bottom: 16px;
+}
+
+/* 카드 세로 flex - w3-third의 float/width 강제 해제 */
+.portfolio-row > div {
+  float: none !important;
+  width: auto !important;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+}
+
+/* 텍스트 영역 남은 공간 채우기 */
+.portfolio-row > div > .w3-container {
+  flex: 1;
+}
+
+/* 이미지 높이 통일 */
+.portfolio-row img {
+  height: 220px;
+  object-fit: cover;
+  width: 100%;
+  display: block;
+}
+
+/* 모바일 대응 */
+@media (max-width: 768px) {
+  .portfolio-row {
+    grid-template-columns: 1fr;
+  }
+}

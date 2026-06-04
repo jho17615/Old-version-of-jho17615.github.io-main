@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>조형우 | Portfolio</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css?family=Raleway"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="w3-light-grey w3-content" style="max-width: 1600px">
+    <!-- Sidebar/menu -->
+    <nav
+      class="w3-sidebar w3-collapse w3-white w3-animate-left"
+      style="z-index: 3; width: 300px"
+      id="mySidebar"
+    >
+      <br />
+      <div class="w3-container">
+        <a
+          href="#"
+          onclick="w3_close()"
+          class="w3-hide-large w3-right w3-jumbo w3-padding w3-hover-grey"
+          title="close menu"
+        >
+          <i class="fa fa-remove"></i>
+        </a>
+        <div class="profile-frame">
+          <div class="profile-inner">
+            <img
+              src="assets/images/a.png"
+              style="width: 100%"
+              class="profile-img"
+            />
+          </div>
+        </div><br /><br />
+        <h4><b>PORTFOLIO</b></h4>
+        <p class="w3-text-grey">조형우</p>
+      </div>
+      <div class="w3-bar-block">
+        <a
+          href="#portfolio"
+          onclick="w3_close()"
+          class="w3-bar-item w3-button w3-padding w3-text-teal"
+          ><i class="fa fa-th-large fa-fw w3-margin-right"></i>PORTFOLIO</a
+        >
+        <a
+          href="#about"
+          onclick="w3_close()"
+          class="w3-bar-item w3-button w3-padding"
+          ><i class="fa fa-user fa-fw w3-margin-right"></i>ABOUT</a
+        >
+        <a
+          href="#contact"
+          onclick="w3_close()"
+          class="w3-bar-item w3-button w3-padding"
+          ><i class="fa fa-envelope fa-fw w3-margin-right"></i>CONTACT</a
+        >
+      </div>
+    </nav>
+
+    <!-- Overlay effect when opening sidebar on small screens -->
+    <div
+      class="w3-overlay w3-hide-large w3-animate-opacity"
+      onclick="w3_close()"
+      style="cursor: pointer"
+      title="close side menu"
+      id="myOverlay"
+    ></div>
+
+    <!-- !PAGE CONTENT! -->
+    <div class="w3-main" style="margin-left: 300px">
+      <!-- Header -->
+      <header id="portfolio">
+        <span
+          class="w3-button w3-hide-large w3-xxlarge w3-hover-text-grey"
+          onclick="w3_open()"
+          ><i class="fa fa-bars"></i
+        ></span>
+        <div class="w3-container">
+          <h1><b>My Portfolio</b></h1>
+          <div class="w3-section w3-bottombar w3-padding-16">
+            <span class="w3-margin-right">Filter:</span>
+            <button type="button" class="filter-btn w3-button w3-black" data-filter="all" onclick="setFilter('all')">ALL</button>
+            <button type="button" class="filter-btn w3-button w3-white" data-filter="ai" onclick="setFilter('ai')">
+              <i class="fa fa-cogs w3-margin-right"></i>AI
+            </button>
+            <button type="button" class="filter-btn w3-button w3-white" data-filter="vision" onclick="setFilter('vision')">
+              <i class="fa fa-eye w3-margin-right"></i>Vision
+            </button>
+            <button type="button" class="filter-btn w3-button w3-white" data-filter="web" onclick="setFilter('web')">
+              <i class="fa fa-globe w3-margin-right"></i>Web
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- First Photo Grid-->
+      <div class="portfolio-row">
+        <div class="w3-third w3-container w3-margin-bottom go-to" data-category="ai vision">
+          <img
+            src="assets/images/b.JPG"
+            alt="산업 현장 AI 안전관리자 위험 감지 프로젝트"
+            style="width: 100%"
+            class="w3-hover-opacity"
+          />
+          <div class="w3-container w3-white go-to" style="cursor: pointer">
+            <p><b>산업 현장 AI 안전관리자 위험 감지 프로젝트</b></p>
+            <p>
+             본 프로젝트는 AI 기술과 실시간 모니터링 시스템을 활용하여 산업 현장에서 발생할 수 있는 위험 요소를 조기에 감지하고, 작업자의 안전을 보장하며, 
+             설비의 안정적인 운영을 지원하는 첨단 통합 안전 관리 시스템을 구축하는 것을 목표로 합니다. 단순 사고 방지 수준을 넘어, 데이터 기반의 예측·분석·대응 기능을 통합하여 스마트 안전 환경을 제공합니다.
+            </p>
+          </div>
+        </div>
+        <div class="w3-third w3-container w3-margin-bottom go-to-todo" data-category="web">
+          <img
+            src="assets/images/c.png"
+            alt="오늘의 plan"
+            style="width: 100%"
+            class="w3-hover-opacity"
+          />
+          <div class="w3-container w3-white" style="cursor: pointer">
+            <p><b>오늘의 plan</b></p>
+            <p>
+              자신의 plan을 만들어보세요. 이 프로그램은 사용자가 하루 동안 해야
+              할 일을 간단하게 기록하고 관리할 수 있는 웹 기반의 Todo List
+              애플리케이션입니다. 브라우저에서 실행되며, 별도의 설치 없이 누구나
+              쉽게 사용할 수 있습니다.
+            </p>
+          </div>
+        </div>
+<div class="w3-third w3-container w3-margin-bottom go-to-d" data-category="ai vision" style="cursor: pointer">
+  <img
+    src="assets/images/d.png"
+    alt="머신비전 제품불량 검출기"
+    style="width: 100%"
+    class="w3-hover-opacity"
+  />
+  <div class="w3-container w3-white">
+    <p><b>머신비전 제품불량 검출기</b></p>
+    <p>
+      본 프로젝트는 머신 비전 기술과 인공지능 기반 이상 탐지(Anomaly Detection) 기법을 활용하여 제품 생산 과정에서 발생할 수 있는 시각적 불량·결함을 실시간으로 감지하고 분석하는 통합 솔루션을 개발하는 것을 목표로 합니다. 기존의 수동 검사 또는 단순 규칙 기반 검사 시스템을 넘어, 데이터 기반의 지능형 검출 방식을 통해 검사 효율성·정확도·속도를 동시에 확보합니다.
+    </p>
+  </div>
+</div>
+        <div class="w3-third w3-container w3-margin-bottom go-to-mediapipe" data-category="ai vision" style="cursor: pointer" onclick="window.open('https://github.com/jho17615/MediaPipe-handnumber', '_blank')">
+          <img
+            src="assets/images/e.png"
+            alt="MediaPipe 숫자 표현 프로젝트"
+            style="width: 100%"
+            class="w3-hover-opacity"
+          />
+          <div class="w3-container w3-white">
+            <p><b>MediaPipe 숫자 표현 프로젝트</b></p>
+            <p>
+              본 프로젝트는 Google MediaPipe의 손 관절 인식 기술과 라즈베리파이를 활용하여 카메라 영상에서 손가락 제스처를 실시간으로 감지하고 숫자를 인식·출력하는 임베디드 AI 인터페이스 시스템입니다. AI 커스텀 학습을 통해 인식 정확도를 지속적으로 향상시키며, 비접촉 제어 인터페이스 구현을 목표로 합니다.
+            </p>
+          </div>
+        </div>
+        <div class="w3-third w3-container w3-margin-bottom go-to-smartdoc" data-category="ai web" style="cursor: pointer" onclick="window.open('https://github.com/jho17615/SmartDocSumm', '_blank')">
+          <img
+            src="assets/images/f.png"
+            alt="SmartDocSumm - AI 문서 자동 분석"
+            style="width: 100%"
+            class="w3-hover-opacity"
+          />
+          <div class="w3-container w3-white">
+            <p><b>SmartDocSumm</b></p>
+            <p>
+              본 프로젝트는 로컬 LLM(Ollama)과 생성형 AI 기술을 활용하여 HWP·PDF 등 다양한 형식의 한국어 문서를 자동으로 분류·요약하고, 결과를 웹 인터페이스에서 통합 관리할 수 있는 풀스택 문서 관리 시스템입니다. 단순 텍스트 추출 수준을 넘어, EasyOCR 기반 이미지·표 인식, JWT 인증, 서버사이드 페이지네이션 등을 통합하여 실무 환경에서 바로 활용 가능한 스마트 문서 처리 환경을 제공합니다.
+            </p>
+          </div>
+        </div>
+        <div class="w3-third w3-container w3-margin-bottom go-to-orderowl" data-category="web" style="cursor: pointer" onclick="window.open('https://github.com/jho17615/OrderOwl', '_blank')">
+          <img
+            src="assets/images/g.png"
+            alt="OrderOwl - 식당 주문 관리 시스템"
+            style="width: 100%"
+            class="w3-hover-opacity"
+          />
+          <div class="w3-container w3-white">
+            <p><b>OrderOwl</b></p>
+            <p>
+              본 프로젝트는 QR코드 기반 테이블 인식과 MVC 패턴을 활용하여 고객이 메뉴 조회·주문·결제를 직접 처리하고, 관리자가 매장·메뉴·주문 현황을 통합 관리할 수 있는 식당 주문 관리 시스템입니다. 단순 주문 접수 수준을 넘어, 카테고리별 메뉴 구성과 테이블 단위 주문 흐름을 체계적으로 설계하여 실제 외식업 환경에 적용 가능한 완성도 높은 서비스를 제공합니다.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pagination -->
+      <div class="w3-center w3-padding-32">
+        <div class="w3-bar">
+          <a href="#" class="w3-bar-item w3-button w3-hover-black">«</a>
+          <a href="#" class="w3-bar-item w3-black w3-button">1</a>
+          <a href="#" class="w3-bar-item w3-button w3-hover-black">2</a>
+          <a href="#" class="w3-bar-item w3-button w3-hover-black">3</a>
+          <a href="#" class="w3-bar-item w3-button w3-hover-black">4</a>
+          <a href="#" class="w3-bar-item w3-button w3-hover-black">»</a>
+        </div>
+      </div>
+
+      <div id="about"></div>
+
+      <div class="w3-container w3-padding-large" style="margin-bottom: 32px">
+        <h4><b>About Me</b></h4>
+        <p>
+          AI·비전·웹 풀스택 개발에 관심을 가진 개발자입니다. Python과 OpenCV 기반의 머신비전 시스템부터 Java Spring 백엔드, React 프론트엔드까지 다양한 스택을 경험하였으며,
+          산업 현장 AI 안전관리, 문서 자동 분석, 주문 관리 시스템 등 실제 환경에 적용 가능한 프로젝트를 꾸준히 개발하고 있습니다.
+        </p>
+        <hr />
+
+        <h4>Technical Skills</h4>
+        <p>Python</p>
+        <div class="w3-grey">
+          <div class="w3-container w3-dark-grey w3-padding w3-center" style="width: 85%">85%</div>
+        </div>
+        <p>Java</p>
+        <div class="w3-grey">
+          <div class="w3-container w3-dark-grey w3-padding w3-center" style="width: 80%">80%</div>
+        </div>
+        <p>JavaScript / TypeScript</p>
+        <div class="w3-grey">
+          <div class="w3-container w3-dark-grey w3-padding w3-center" style="width: 75%">75%</div>
+        </div>
+        <p>C++</p>
+        <div class="w3-grey">
+          <div class="w3-container w3-dark-grey w3-padding w3-center" style="width: 65%">65%</div>
+        </div>
+        <p>HTML / CSS</p>
+        <div class="w3-grey">
+          <div class="w3-container w3-dark-grey w3-padding w3-center" style="width: 80%">80%</div>
+        </div>
+      </div>
+
+      <!-- Contact Section -->
+      <div class="w3-container w3-padding-large w3-grey">
+        <h4 id="contact"><b>Contact Me</b></h4>
+        <div
+          class="w3-row-padding w3-center w3-padding-24"
+          style="margin: 0 -16px"
+        >
+          <div class="w3-third w3-dark-grey">
+            <p><i class="fa fa-envelope w3-xxlarge w3-text-light-grey"></i></p>
+            <p>jho17615@naver.com</p>
+          </div>
+          <div class="w3-third w3-teal">
+            <p>
+              <i class="fa fa-map-marker w3-xxlarge w3-text-light-grey"></i>
+            </p>
+            <p>수원</p>
+          </div>
+          <div class="w3-third w3-dark-grey">
+            <p><i class="fa fa-phone w3-xxlarge w3-text-light-grey"></i></p>
+            <p>010-9686-3310</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <footer class="w3-container w3-padding-16 w3-dark-grey w3-center">
+        <p>© 2025 조형우 · jho17615@naver.com</p>
+      </footer>
+
+      <!-- End page content -->
+    </div>
+    <script>
+    // 사이드바
+    function w3_open() {
+      document.getElementById("mySidebar").style.display = "block";
+      document.getElementById("myOverlay").style.display = "block";
+    }
+    function w3_close() {
+      document.getElementById("mySidebar").style.display = "none";
+      document.getElementById("myOverlay").style.display = "none";
+    }
+
+    // 카드 클릭 이벤트
+    document.addEventListener("DOMContentLoaded", function() {
+      var gt = document.querySelector(".go-to");
+      if (gt) gt.addEventListener("click", function() {
+        window.open("https://github.com/jho17615/-AI-vision-safety-detection", "_blank");
+      });
+      document.querySelectorAll(".go-to-todo").forEach(function(el) {
+        el.addEventListener("click", function() { open("TodoList/index.html", "_blank"); });
+      });
+      document.querySelectorAll(".go-to-d").forEach(function(el) {
+        el.addEventListener("click", function() {
+          window.open("https://github.com/jho17615/-MFC-Machine-Vision-Product-Defect-Detector", "_blank");
+        });
+      });
+    });
+
+    // 필터 + 페이지네이션
+    var ITEMS_PER_PAGE = 3;
+    var currentPage = 1;
+    var currentFilter = "all";
+
+    function getAllCards() {
+      return Array.from(document.querySelectorAll(".portfolio-row > div"));
+    }
+
+    function getFilteredCards() {
+      return getAllCards().filter(function(card) {
+        if (currentFilter === "all") return true;
+        return (card.dataset.category || "").includes(currentFilter);
+      });
+    }
+
+    function setFilter(filter) {
+      currentFilter = filter;
+      document.querySelectorAll(".filter-btn").forEach(function(btn) {
+        btn.classList.toggle("w3-black", btn.dataset.filter === filter);
+        btn.classList.toggle("w3-white", btn.dataset.filter !== filter);
+      });
+      showPage(1);
+    }
+
+    function showPage(page) {
+      var allCards = getAllCards();
+      var filtered = getFilteredCards();
+      var totalPages = Math.max(1, Math.ceil(filtered.length / ITEMS_PER_PAGE));
+      currentPage = Math.max(1, Math.min(page, totalPages));
+      var start = (currentPage - 1) * ITEMS_PER_PAGE;
+
+      allCards.forEach(function(card) { card.style.display = "none"; });
+      filtered.slice(start, start + ITEMS_PER_PAGE).forEach(function(card) {
+        card.style.display = "flex";
+      });
+
+      renderPagination(totalPages);
+      equalizeCardContent();
+    }
+
+    function renderPagination(totalPages) {
+      var bar = document.querySelector(".w3-bar");
+      if (!bar) return;
+      bar.innerHTML = "";
+
+      var prev = document.createElement("a");
+      prev.href = "javascript:void(0)";
+      prev.className = "w3-bar-item w3-button w3-hover-black";
+      prev.textContent = "«";
+      prev.onclick = function() { showPage(currentPage - 1); };
+      bar.appendChild(prev);
+
+      for (var i = 1; i <= totalPages; i++) {
+        (function(p) {
+          var btn = document.createElement("a");
+          btn.href = "javascript:void(0)";
+          btn.className = "w3-bar-item w3-button w3-hover-black" + (p === currentPage ? " w3-black" : "");
+          btn.textContent = p;
+          btn.onclick = function() { showPage(p); };
+          bar.appendChild(btn);
+        })(i);
+      }
+
+      var next = document.createElement("a");
+      next.href = "javascript:void(0)";
+      next.className = "w3-bar-item w3-button w3-hover-black";
+      next.textContent = "»";
+      next.onclick = function() { showPage(currentPage + 1); };
+      bar.appendChild(next);
+    }
+
+    function equalizeCardContent() {
+      var visible = Array.from(
+        document.querySelectorAll(".portfolio-row > div > .w3-container")
+      ).filter(function(el) { return el.parentElement.style.display !== "none"; });
+
+      visible.forEach(function(el) { el.style.height = "auto"; });
+      var maxH = 0;
+      visible.forEach(function(el) { if (el.offsetHeight > maxH) maxH = el.offsetHeight; });
+      visible.forEach(function(el) { el.style.height = maxH + "px"; });
+    }
+
+    window.addEventListener("load", function() { showPage(1); });
+    window.addEventListener("resize", function() { showPage(currentPage); });
+    </script>
+  </body>
+</html>
